@@ -1,1 +1,1 @@
-Welcome to the jenkins-job-dsl wiki!
+Welcome to the `repository-connector-plugin` wiki!
