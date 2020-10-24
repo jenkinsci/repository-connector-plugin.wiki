@@ -40,4 +40,4 @@ unclassified:
 
 ### Jenkins UI
 
-![Repository Configuration](/images/RepositoryConfiguration.png)
+[[/images/RepositoryConfiguration.png]]
